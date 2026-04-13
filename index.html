@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Treino ABC</title>
+
+<style>
+body {
+    font-family: Arial;
+    margin: 20px;
+    background: #f4f6f8;
+}
+
+.tabs {
+    display: flex;
+    margin-bottom: 10px;
+}
+
+.tab {
+    padding: 10px 20px;
+    cursor: pointer;
+    background: #ddd;
+    margin-right: 5px;
+    border-radius: 5px;
+}
+
+.tab.active {
+    background: #007bff;
+    color: white;
+}
+
+.content {
+    display: none;
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.content.active {
+    display: block;
+}
+
+.exercise {
+    margin-bottom: 20px;
+}
+
+.exercise img {
+    width: 200px;
+    display: block;
+    margin-top: 5px;
+}
+</style>
+
+<script>
+function openTab(day) {
+    document.querySelectorAll('.content').forEach(c => c.classList.remove('active'));
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+
+    document.getElementById(day).classList.add('active');
+    document.getElementById("tab-" + day).classList.add('active');
+}
+</script>
+
+</head>
+
+<body>
+
+<h2>🏋️ Treino ABC Semanal Luan Henrique</h2>
+
+<div class="tabs">
+    <div class="tab active" id="tab-seg" onclick="openTab('seg')">Seg (A)</div>
+    <div class="tab" id="tab-ter" onclick="openTab('ter')">Ter (B)</div>
+    <div class="tab" id="tab-qua" onclick="openTab('qua')">Qua (C)</div>
+    <div class="tab" id="tab-qui" onclick="openTab('qui')">Qui (A)</div>
+    <div class="tab" id="tab-sex" onclick="openTab('sex')">Sex (B)</div>
+    <div class="tab" id="tab-sab" onclick="openTab('sab')">Sáb (C)</div>
+</div>
+
+<!-- TREINO A -->
+<div id="seg" class="content active">
+<h3>Treino A (Costas + Bíceps)</h3>
+
+<div class="exercise">
+Pulley Frente – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Lat-Pulldown.gif">
+</div>
+
+<div class="exercise">
+Remada Baixa Fechada Máquina – 3x 10-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/close-grip-cable-row.gif">
+</div>
+
+<div class="exercise">
+Remada alta aberta – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Seated-Row-Machine.gif">
+</div>
+
+<div class="exercise">
+Cruxifixo inverso na máquina – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Rear-Delt-Machine-Flys.gif">
+</div>
+
+<div class="exercise">
+Rosca Direta – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Barbell-Curl.gif">
+</div>
+
+<div class="exercise">
+Rosca Scott Maquina – 3x 12-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Lever-Preacher-Curl.gif">
+</div>
+</div>
+
+<!-- TREINO B -->
+<div id="ter" class="content">
+<h3>Treino B (Pernas)</h3>
+
+<div class="exercise">
+Agachamento Livre – 3x 6-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2024/10/smith-machine-squat.gif">
+</div>
+
+<div class="exercise">
+Leg Press – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2015/11/Leg-Press.gif">
+</div>
+
+<div class="exercise">
+Cadeira Extensora – 3x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/LEG-EXTENSION.gif">
+</div>
+
+<div class="exercise">
+Mesa Flexora – 4x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Leg-Curl.gif">
+</div>
+
+<div class="exercise">
+Cadeira Flexora – 4x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/08/Seated-Leg-Curl.gif">
+</div>
+
+<div class="exercise">
+Panturrilha Sentado – 3x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Lever-Seated-Calf-Raise.gif">
+</div>
+
+
+<div class="exercise">
+Panturrilha Em Pé – 3x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/09/Hack-Machine-One-Leg-Calf-Raise.gif">
+</div>
+</div>
+
+<!-- TREINO C -->
+<div id="qua" class="content">
+<h3>Treino C (Peito + Ombro + Tríceps)</h3>
+
+<div class="exercise">
+Supino (Preferencia Maquina) – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Inner-Chest-Press-Machine.gif">
+</div>
+
+<div class="exercise">
+Supino Inclinado alteres 30º – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Incline-Dumbbell-Press.gif">
+</div>
+
+<div class="exercise">
+Crucifixo Maquina – 3x 10-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Pec-Deck-Fly.gif">
+</div>
+
+<div class="exercise">
+Elevação Lateral – 4x 10-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Seated-Dumbbell-Lateral-Raise.gif">
+</div>
+
+<div class="exercise">
+Tríceps Pulley – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Pushdown.gif">
+</div>
+
+<div class="exercise">
+Tríceps Pulley Testa – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Cable-Rope-Overhead-Triceps-Extension.gif">
+</div>
+</div>
+
+<!-- TREINO A -->
+<div id="qui" class="content active">
+<h3>Treino A (Costas + Bíceps)</h3>
+
+<div class="exercise">
+Pulley Frente – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Lat-Pulldown.gif">
+</div>
+
+<div class="exercise">
+Remada Baixa Fechada Máquina – 3x 10-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/close-grip-cable-row.gif">
+</div>
+
+<div class="exercise">
+Remada alta aberta – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Seated-Row-Machine.gif">
+</div>
+
+<div class="exercise">
+Cruxifixo inverso na máquina – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Rear-Delt-Machine-Flys.gif">
+</div>
+
+<div class="exercise">
+Rosca Direta – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Barbell-Curl.gif">
+</div>
+
+<div class="exercise">
+Rosca Scott Maquina – 3x 12-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Lever-Preacher-Curl.gif">
+</div>
+</div>
+
+<!-- TREINO B -->
+<div id="sex" class="content">
+<h3>Treino B (Pernas)</h3>
+
+<div class="exercise">
+Agachamento Livre – 3x 6-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2024/10/smith-machine-squat.gif">
+</div>
+
+<div class="exercise">
+Leg Press – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2015/11/Leg-Press.gif">
+</div>
+
+<div class="exercise">
+Cadeira Extensora – 3x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/LEG-EXTENSION.gif">
+</div>
+
+<div class="exercise">
+Mesa Flexora – 4x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Leg-Curl.gif">
+</div>
+
+<div class="exercise">
+Cadeira Flexora – 4x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/08/Seated-Leg-Curl.gif">
+</div>
+
+<div class="exercise">
+Panturrilha Sentado – 3x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Lever-Seated-Calf-Raise.gif">
+</div>
+
+
+<div class="exercise">
+Panturrilha Em Pé – 3x 15-20
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/09/Hack-Machine-One-Leg-Calf-Raise.gif">
+</div>
+</div>
+
+<!-- TREINO C -->
+<div id="sab" class="content">
+<h3>Treino C (Peito + Ombro + Tríceps)</h3>
+
+<div class="exercise">
+Supino (Preferencia Maquina) – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/06/Inner-Chest-Press-Machine.gif">
+</div>
+
+<div class="exercise">
+Supino Inclinado alteres 30º – 3x 8-12
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Incline-Dumbbell-Press.gif">
+</div>
+
+<div class="exercise">
+Crucifixo Maquina – 3x 10-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Pec-Deck-Fly.gif">
+</div>
+
+<div class="exercise">
+Elevação Lateral – 4x 10-15
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Seated-Dumbbell-Lateral-Raise.gif">
+</div>
+
+<div class="exercise">
+Tríceps Pulley – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/02/Pushdown.gif">
+</div>
+
+<div class="exercise">
+Tríceps Pulley Testa – 3x 6-10
+<img src="https://fitnessprogramer.com/wp-content/uploads/2021/04/Cable-Rope-Overhead-Triceps-Extension.gif">
+</div>
+</div>
+<!-- Repetições -->
+<!--<div id="qui" class="content"><h3>Treino A (repetição)</h3></div>
+<div id="sex" class="content"><h3>Treino B (repetição)</h3></div>
+<div id="sab" class="content"><h3>Treino C (repetição)</h3></div>-->
+
+</body>
+</html>
